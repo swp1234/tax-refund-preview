@@ -1,6 +1,6 @@
 // Service Worker for Tax Refund Preview App
 const CACHE_PREFIX = 'tax-refund-';
-const CACHE_NAME = `${CACHE_PREFIX}v4-bridge225-pngld`;
+const CACHE_NAME = `${CACHE_PREFIX}v5-bridge225-pngld`;
 const APP_SCOPE = '/tax-refund-preview/';
 const ASSETS = [
     './',
